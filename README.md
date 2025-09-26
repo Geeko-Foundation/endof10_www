@@ -1,6 +1,7 @@
 # New Endof10 Django Wagtail Site
 
 A new website for the Endof10 initiative, using Django Wagtail CMS.
+For more info on Wagtail CMS: https://wagtail.io/
 
 To install Wagtail CMS by hand type the following commands:
 
