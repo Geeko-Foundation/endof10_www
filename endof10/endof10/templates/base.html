@@ -1,5 +1,4 @@
 {% load static wagtailcore_tags wagtailuserbar %}
-
 <!DOCTYPE html>
 <html lang="en">
     <head>
@@ -35,18 +34,31 @@
         {% wagtailuserbar %}
         <header>
         <h1>
-        <a href="https://endof10.org/" class="siteTitle">
+        <a href="/" class="siteTitle">
             End of 10
         </a>
         </h1>
-        </header>
-        {% block content %}{% endblock %}
+        <nav><ul>
+        {% for item in page.get_site.root_page.get_children.live.in_menu %}
+            <li><a href="{% pageurl item %}">{{ item.title }}</a></li>
+        {% endfor %}
+        </ul>
 
+        </nav>
+
+        </header>
+        {% block content %}
+        {% endblock %}
+
+        {% include "includes/footer.html" %}
         {# Global javascript #}
         <script type="text/javascript" src="{% static 'js/endof10.js' %}"></script>
 
         {% block extra_js %}
         {# Override this in templates to add extra javascript #}
         {% endblock %}
+
+        {#% include "includes/cookie_warn.html" %#}
+
     </body>
 </html>

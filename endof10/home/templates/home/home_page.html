@@ -1,15 +1,40 @@
 {% extends "base.html" %}
-
-<!-- load wagtailcore_tags by adding this: -->
-{% load wagtailcore_tags %}
+{% load wagtailcore_tags wagtailimages_tags %}
+{% load supporter_links %}
 
 {% block body_class %}template-homepage{% endblock %}
 
-<!-- replace everything below with: -->
 {% block content %}
     <main>
     <div class="home">
-        {{ page.body|richtext }}
+        <h2>{{ page.hero_text }}</h2>
+        {% if page.hero_cta_link %}
+            <a href="{% pageurl page.hero_cta_link %}">
+                {% firstof page.hero_cta page.hero_cta_link.title %}
+            </a>
+        {% endif %}
+        <p>{{ page.body|richtext }}</p>
+
+
+        <article>
+            {% for block in page.body_stream %}
+                {% if block.block_type == 'cta_button' %}
+                    <div class="card">
+                        {{ block.value.cta_desc }}
+                        <p>
+                            <a href="{{ block.value.cta_link }}">{{ block.value.cta_text }}</a>
+                        </p>
+                    </div>
+                {% elif block.block_type == 'supporter' %}
+                    {{ block.value.heading }}
+                    {% get_supporter_links %}
+                {% else %}
+                    {% include_block block %}
+                {% endif %}
+            {% endfor %}
+        </article>
+
+
     </div>
     </main>
-{% endblock %}
+{% endblock content %}

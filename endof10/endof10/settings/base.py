@@ -24,8 +24,12 @@ BASE_DIR = os.path.dirname(PROJECT_DIR)
 # Application definition
 
 INSTALLED_APPS = [
+    "blog",
     "home",
     "search",
+    "base",
+    "place",
+    "supporter",
     "wagtail.contrib.forms",
     "wagtail.contrib.redirects",
     "wagtail.embeds",
@@ -46,6 +50,8 @@ INSTALLED_APPS = [
     "django.contrib.sessions",
     "django.contrib.messages",
     "django.contrib.staticfiles",
+    # Add this line to install wagtail.contrib.settings:
+    "wagtail.contrib.settings",
 ]
 
 MIDDLEWARE = [
@@ -74,6 +80,8 @@ TEMPLATES = [
                 "django.template.context_processors.request",
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
+                # Add this to register the _settings_ context processor:
+                "wagtail.contrib.settings.context_processors.settings",
             ],
         },
     },
@@ -172,10 +180,20 @@ WAGTAILSEARCH_BACKENDS = {
 
 # Base URL to use when referring to full URLs within the Wagtail admin backend -
 # e.g. in notification emails. Don't include '/admin' or a trailing slash
-WAGTAILADMIN_BASE_URL = "http://example.com"
+WAGTAILADMIN_BASE_URL = "http://endof10.org"
 
 # Allowed file extensions for documents in the document library.
 # This can be omitted to allow all files, but note that this may present a security risk
 # if untrusted users are allowed to upload files -
 # see https://docs.wagtail.org/en/stable/advanced_topics/deploying.html#user-uploaded-files
 WAGTAILDOCS_EXTENSIONS = ['csv', 'docx', 'key', 'odt', 'pdf', 'pptx', 'rtf', 'txt', 'xlsx', 'zip']
+
+#WAGTAILADMIN_RICH_TEXT_EDITORS = {
+#    "default": {
+#        "WIDGET": "wagtail.admin.rich_text.DraftailRichTextArea",
+#        "OPTIONS": {
+#            # pick the features you want to allow
+#            "features": ["h2", "h3", "bold", "italic", "link", "ol", "ul", "hr", "image", "warn"]
+#        },
+#    }
+#}

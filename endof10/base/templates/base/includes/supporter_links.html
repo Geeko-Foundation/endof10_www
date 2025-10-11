@@ -1,0 +1,11 @@
+{% load wagtailcore_tags %}
+<style>
+    icon-white {
+        filter: invert(98%) sepia(12%) saturate(0%) hue-rotate(271deg) brightness(112%) contrast(100%);
+    }
+</style>
+<div class="supporters">
+    {% for link in all_supporter_links %}
+        <a href="{{ link.href }}" target="_blank" title="{{ link.name|richtext }}"><img src="/static/img/{{ link.icon }}.svg" class="icon-white"></a>
+    {% endfor %}
+</div>

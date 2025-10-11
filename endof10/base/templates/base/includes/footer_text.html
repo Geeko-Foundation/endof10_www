@@ -1,0 +1,12 @@
+{% load wagtailcore_tags %}
+
+<div>
+    {{ footer_text|richtext }}
+
+
+    {% for msg in all_footer_text %}
+    <p>
+        {{ msg.body|richtext }}
+    </p>
+    {% endfor %}
+</div>

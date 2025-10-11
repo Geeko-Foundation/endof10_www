@@ -4,7 +4,7 @@
     font-style: normal;
     font-weight: 100 900;
     font-display: swap;
-    src: url(/static/css//InterVariable.woff2) format("woff2")
+    src: url("/static/css/InterVariable.woff2") format("woff2")
 }
 
 @font-face {
@@ -12,7 +12,7 @@
     font-style: italic;
     font-weight: 100 900;
     font-display: swap;
-    src: url(/static/css/InterVariable-Italic.woff2) format("woff2")
+    src: url("/static/css/InterVariable-Italic.woff2") format("woff2")
 }
 
 * {
@@ -385,7 +385,7 @@ a.btn:active {
 }
 
 .box.box-warning::before {
-    content: url(/warning.svg);
+    content: url(/static/css/warning.svg);
     margin: 0 1rem 0 .5rem;
     display: block
 }
@@ -633,7 +633,8 @@ main > .home .homeTeaser p {
     }
 
     .supporters svg {
-        max-height: 32px
+        max-height: 32px;
+        background-color: #fff;
     }
 
     .supporters a {
@@ -731,3 +732,21 @@ span.searchonly {
     aria-hidden: true
 }
 
+/* add warning box (wagtail)*/
+h4  {
+    border-radius: 1.5rem;
+    color: #f8e45c;
+    background: #08214299;
+    border-color: #e2bb0b;
+    display: flex;
+    text-align: left;
+    align-items: center;
+    padding: 1rem;
+    margin: 3rem auto 1.5rem
+}
+
+h4:before {
+    content: url(/static/img/warning.svg);
+    margin: 0 1rem 0 .5rem;
+    display: block
+}

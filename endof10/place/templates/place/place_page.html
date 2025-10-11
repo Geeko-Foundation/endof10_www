@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% load wagtailcore_tags %}
+
+{% block content %}
+    <h1>{{ page.title }}</h1>
+    <p class="meta">{{ page.first_published_at }}</p>
+    <div class="intro">{{ page.intro }}</div>
+    <main>
+    {{ page.body|richtext }}
+    </main>
+    <p><a href="{{ page.get_parent.url }}">Return to blog</a></p>
+{% endblock %}

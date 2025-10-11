@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% load wagtailcore_tags %}
+
+{% block body_class %}template-blogindexpage{% endblock %}
+
+{% block content %}
+    <main>
+<!--    <h1>{{ page.title }}
+        <svg id="RSSicon" viewBox="0 0 8 8" width="1em" height="1em" fill="currentColor"><circle class="symbol" cx="2" cy="6" r="1"></circle><path class="symbol" d="m1 4a3 3 0 013 3h1A4 4 0 001 3z"></path><path class="symbol" d="m1 2a5 5 0 015 5h1A6 6 0 001 1z"></path></svg></h1>
+    <div class="intro">{{ page.intro|richtext }}</div>-->
+    <ul class="news">
+        {% for post in page.get_children %}
+        <li>
+            <h3>
+                <a href="{% pageurl post %}">{{ post.title }}</a>
+            </h3>
+            <time datetime="{{ post.specific.date }}">
+                <span class="pe_icon">📆</span>
+                <span class="sr-only">Publication time</span> {{ post.specific.date }}
+            </time>
+            <p>
+            {{ post.specific.intro }}
+            </p>
+            <p>
+                <a href="{% pageurl post %}">Read More</a>
+            </p>
+            </li>
+        {% endfor %}
+    </ul>
+</main>
+{% endblock %}
