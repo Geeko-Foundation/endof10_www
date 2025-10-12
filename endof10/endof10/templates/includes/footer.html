@@ -25,4 +25,8 @@
     <script src="/static/js/endof10.js" crossorigin="anonymous"></script>
     {# Add footer_text: #}
     {#% get_footer_text %#}
+    {% if location.country %}
+        It appears that you are visiting us from {{ location.country }}. Do you want us to change the language to {{ location.country_code }}? <a href="">Click here</a>.
+    {% endif %}
+
 </footer>

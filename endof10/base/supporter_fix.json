@@ -1,0 +1,344 @@
+[
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 1,
+    "fields": {
+      "name": "ANSOL",
+      "icon": "logos/ansol",
+      "href": "https://ansol.org"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 2,
+    "fields": {
+      "name": "anstiftung",
+      "icon": "logos/anstiftung",
+      "href": "https://anstiftung.de/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 3,
+    "fields": {
+      "name": "APELL",
+      "icon": "logos/apell",
+      "href": "https://apell.info"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 4,
+    "fields": {
+      "name": "Aspiration and Electronic Frontier",
+      "icon": "logos/aspiration",
+      "href": "https://aspirationtech.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 5,
+    "fields": {
+      "name": "Associazione LibreItalia",
+      "icon": "logos/libreitalia",
+      "href": "https://libreitalia.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 6,
+    "fields": {
+      "name": "Bits und Bäume",
+      "icon": "logos/bits-und-baeume",
+      "href": "https://bits-und-baeume.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 7,
+    "fields": {
+      "name": "CNLL",
+      "icon": "logos/cnll",
+      "href": "https://cnll.fr/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 8,
+    "fields": {
+      "name": "Computertruhe e. V.",
+      "icon": "logos/computertruhe",
+      "href": "https://computertruhe.de"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 9,
+    "fields": {
+      "name": "Datenpunks e.V.",
+      "icon": "logos/datenpunks_mono_scaled",
+      "href": "https://datenpunks.de/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 10,
+    "fields": {
+      "name": "Debian",
+      "icon": "logos/debian",
+      "href": "https://www.debian.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 11,
+    "fields": {
+      "name": "Digitale Gesellschaft",
+      "icon": "logos/digitalegesellschaft",
+      "href": "https://digitalegesellschaft.de/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 12,
+    "fields": {
+      "name": "EDRi",
+      "icon": "logos/edri",
+      "href": "https://edri.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 13,
+    "fields": {
+      "name": "/e/ foundation",
+      "icon": "logos/efoundation",
+      "href": "https://e.foundation/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 14,
+    "fields": {
+      "name": "EU OS",
+      "icon": "logos/euos",
+      "href": "https://eu-os.eu/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 15,
+    "fields": {
+      "name": "Fedora",
+      "icon": "logos/fedora",
+      "href": "https://fedoraproject.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 16,
+    "fields": {
+      "name": "FOSS United Foundation",
+      "icon": "logos/fossunited",
+      "href": "https://fossunited.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 17,
+    "fields": {
+      "name": "Framework",
+      "icon": "logos/framework-logo",
+      "href": "https://frame.work"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 18,
+    "fields": {
+      "name": "Free Software Foundation Europe",
+      "icon": "logos/fsfe",
+      "href": "https://fsfe.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 19,
+    "fields": {
+      "name": "FIfF e.V. - Forum InformatikerInnen für Frieden und gesellschaftliche Verantwortung",
+      "icon": "logos/fiff",
+      "href": "https://www.fiff.de"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 20,
+    "fields": {
+      "name": "GNOME",
+      "icon": "logos/gnome",
+      "href": "https://www.gnome.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 21,
+    "fields": {
+      "name": "Homo Digitalis",
+      "icon": "logos/homodigitalis",
+      "href": "https://homodigitalis.gr"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 22,
+    "fields": {
+      "name": "iFixit",
+      "icon": "logos/ifixit",
+      "href": "https://www.ifixit.com/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 23,
+    "fields": {
+      "name": "Italian Linux Society",
+      "icon": "logos/italianlinuxsociety",
+      "href": "https://www.ils.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 24,
+    "fields": {
+      "name": "KDE e.V.",
+      "icon": "logos/kde",
+      "href": "https://kde.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 25,
+    "fields": {
+      "name": "Kubuntu Focus",
+      "icon": "logos/kubuntufocus",
+      "href": "https://kfocus.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 26,
+    "fields": {
+      "name": "Linux Magazine",
+      "icon": "logos/linuxmagazine",
+      "href": "https://www.linux-magazine.com/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 27,
+    "fields": {
+      "name": "Iuridicum Remedium",
+      "icon": "logos/iure",
+      "href": "https://www.iure.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 28,
+    "fields": {
+      "name": "Nextcloud",
+      "icon": "logos/nextcloud",
+      "href": "https://nextcloud.com/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 29,
+    "fields": {
+      "name": "openSUSE",
+      "icon": "logos/opensuse",
+      "href": "https://opensuse.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 30,
+    "fields": {
+      "name": "Open Source Initiative",
+      "icon": "logos/osi",
+      "href": "https://opensource.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 31,
+    "fields": {
+      "name": "Repair Cafe",
+      "icon": "logos/repaircafe",
+      "href": "https://www.repaircafe.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 32,
+    "fields": {
+      "name": "Right to Repair Europe",
+      "icon": "logos/righttorepaireurope",
+      "href": "https://repair.eu/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 33,
+    "fields": {
+      "name": "Runder Tisch Reparatur",
+      "icon": "logos/rundertischreparatur",
+      "href": "https://runder-tisch-reparatur.de/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 34,
+    "fields": {
+      "name": "Software Freedom Conservancy",
+      "icon": "logos/sfc",
+      "href": "https://sfconservancy.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 35,
+    "fields": {
+      "name": "The Document Foundation",
+      "icon": "logos/documentfoundation",
+      "href": "https://www.documentfoundation.org/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 36,
+    "fields": {
+      "name": "TuxDigital",
+      "icon": "logos/tuxdigital",
+      "href": "https://tuxdigital.com/"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 37,
+    "fields": {
+      "name": "Vrijschrift",
+      "icon": "logos/vrijschrift",
+      "href": "https://vrijschrift.org"
+    }
+  },
+  {
+    "model": "supporter.supporterlinks",
+    "pk": 38,
+    "fields": {
+      "name": "Zorin OS",
+      "icon": "logos/zorinos",
+      "href": "https://zorin.com/os/"
+    }
+  }
+]

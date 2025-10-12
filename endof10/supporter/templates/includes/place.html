@@ -1,0 +1,39 @@
+<ul class="places">
+    {% for place in all_locations %}
+        <li style="display: block;">
+            <h3>
+                <a href="{{ place.url }}" target="_blank">
+                    {{ place.name }}
+                </a>
+            </h3>
+            <ul>
+                <li>🔗 <a href="{{ place.url }}" target="_blank">Website</a></li>
+                <li>💶 <span class="sr-only">costs: </span>{{ place.estimatedCost }}</li>
+            </ul>
+            <div class="pe_leftright">
+                <p class="pe_icblock">
+                    <span class="pe_icon">🌍</span>
+                    <span class="pe_content">
+                <a href="http://www.openstreetmap.org/?mlat={{ place.latitude }}&amp;mlon={{ place.longitude }}&amp;layers=T"
+                   target="_blank">
+                    {{ place.streetAddress }}<br>
+                    {{ place.postalCode }}  - {{ place.addressLocality }},
+                    <span class="country">
+                        {{ place.addressCountry }}
+                    </span>
+                    <span class="searchonly"> {{ place.addressRegion }}</span>
+                </a>
+            </span>
+                </p>
+                <p class="pe_icblock" title="{{ place.openingHours }}opening hours: {{ place.openingHours }}">
+                    <span class="pe_icon">📆</span>
+                    <span class="pe_content">
+                <span class="sr-only">opening hours: </span>
+                {{ place.openingHours }}
+            </span>
+                </p>
+            </div>
+        {{ place.description }}
+        </li>
+    {% endfor %}
+</ul>

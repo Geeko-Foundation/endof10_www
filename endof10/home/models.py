@@ -1,5 +1,4 @@
 from django.db import models
-
 from wagtail.models import Page
 from wagtail.fields import RichTextField, StreamField
 from wagtail import blocks
@@ -7,6 +6,11 @@ from wagtail.images.blocks import ImageBlock
 
 # import MultiFieldPanel:
 from wagtail.admin.panels import FieldPanel, MultiFieldPanel
+
+# get location info
+from django.utils.functional import cached_property
+from django.core.cache import cache
+from endof10.utilities import client_ip, lookup_location
 
 
 class HomePage(Page):
@@ -69,3 +73,32 @@ class HomePage(Page):
         FieldPanel('body'),
         FieldPanel('body_stream'),
     ]
+
+    def get_context(self, request, *args, **kwargs):
+        ctx = super().get_context(request, *args, **kwargs)
+        ctx["location"] = lookup_location(client_ip(request))
+        print(ctx)
+        return ctx
+
+    #@cached_property
+    #def location(self) -> dict:
+    #    """
+    #    Proxy/computed field: not stored in DB.
+    #    Uses cache to avoid repeated external lookups.
+    #    """
+    #    if not self.ip_address:
+    #        return {}
+    #    cache_key = f"loc:{self.ip_address}"
+    #    data = cache.get(cache_key)
+    #    if data is None:
+    #        data = lookup_location(self.ip_address)
+    #        cache.set(cache_key, data, 600)  # 10 minutes
+    #    return data
+
+    #@property
+    #def country(self):
+    #    return self.location.get("country")
+
+    #@property
+    #def region(self):
+    #    return self.location.get("region")
