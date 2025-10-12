@@ -28,7 +28,7 @@ def get_footer_level3_pages(context):
     if site is None:
         site = Site.find_for_request(request)
     root = site.root_page
-    for d in root.get_descendants().live():
-        print(d.title)
+    #for d in root.get_descendants().live():
+    #    print(d.title)
 
     return root.get_descendants().live().filter(depth=root.depth + 1)

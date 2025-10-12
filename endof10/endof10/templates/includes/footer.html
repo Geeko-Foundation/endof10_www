@@ -26,7 +26,8 @@
     {# Add footer_text: #}
     {#% get_footer_text %#}
     {% if location.country %}
-        It appears that you are visiting us from {{ location.country }}. Do you want us to change the language to {{ location.country_code }}? <a href="">Click here</a>.
+        <p class="footnote">
+            It appears that you are visiting us from <b>{{ location.country }}</b>. Do you want us to change the language to {{ location.country_code }}? <a href="">Click here</a>.
+        </p>
     {% endif %}
-
 </footer>

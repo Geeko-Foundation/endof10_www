@@ -21,13 +21,15 @@
         <!-- retrieves places for the Place page -->
         {%  if page.title == "Places" %}
         <article>
+            <section>
             <p><small>
                 We have supporters in {% get_countries %} with more coming soon!
                 </small>
             </p>
-            <section></section>
+            <p>
                 However as it appears that you are visiting us from {{ request.session.country }}, here are the closest locations to you:
-                {% get_locations %}
+                {% get_locations_local %}
+                </p>
             </section>
         </article>
         {% endif %}

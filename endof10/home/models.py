@@ -77,7 +77,7 @@ class HomePage(Page):
     def get_context(self, request, *args, **kwargs):
         ctx = super().get_context(request, *args, **kwargs)
         ctx["location"] = lookup_location(client_ip(request))
-        print(ctx)
+        #print('location from home model: '+str(ctx))
         return ctx
 
     #@cached_property

@@ -1,11 +1,8 @@
 # various helper routines
 import requests
+from django.conf import settings
 
 def client_ip(request):
-    #xff = request.META.get("HTTP_X_FORWARDED_FOR")
-    #print(xff)
-    #return xff.split(",")[0].strip() if xff else request.META.get("REMOTE_ADDR")
-    # Respect reverse proxy headers if present
     xff = request.META.get("HTTP_X_FORWARDED_FOR")
     if xff:
         # X-Forwarded-For may contain a list: client, proxy1, proxy2...
@@ -16,7 +13,8 @@ def client_ip(request):
     # Optional: allow explicit ip override for local/dev testing
     if ip in ("127.0.0.1", "::1") and request.GET.get("ip"):
         ip = request.GET["ip"].strip()
-    print(ip)
+    ip = "95.114.249.161"
+    print('get client ip: '+ip)
     return ip
 
 class LocationError(Exception):
@@ -24,14 +22,13 @@ class LocationError(Exception):
 
 def lookup_location(ip: str | None) -> dict:
     """Return a normalized location dict for an IP (or empty dict on failure)."""
-    #ip='95.117.248.48'
-    #print('client_ip: '+ip)
+    print('lookup_location: '+ip)
     if not ip or ip in ("127.0.0.1", "::1"):
         return {}
     client_ip = ip
     fields = "status,message,country,countryCode,region,regionName,city,zip,lat,lon,timezone,isp,org,query"
     url = f"http://ip-api.com/json/{client_ip}?fields={fields}"
-    #print(' sending url: '+url)
+    print(' sending url: '+url)
     try:
         r = requests.get(url, timeout=4)
         r.raise_for_status()
@@ -39,7 +36,7 @@ def lookup_location(ip: str | None) -> dict:
 
     except Exception:
         return {"ok": False, "error": "Unable to lookup location."}
-
+    print(str(data))
     # normalize to what your app needs
     return {
         "ok": True,

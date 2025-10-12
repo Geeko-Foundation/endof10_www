@@ -1,6 +1,7 @@
 from django.shortcuts import render
 
 ## for location
+
 from django.http import JsonResponse
 from django.views.decorators.http import require_GET
 from django.views.decorators.cache import cache_page
@@ -18,11 +19,10 @@ def location_view(request):
     ip = request.GET.get("ip") or _client_ip(request)
     data = lookup_location(ip)
     request.session['country'] = data['country']
-
-    #return JsonResponse({"ok": bool(data), "data": data})
     return JsonResponse(data)
 
 # https://ip-api.com/docs/api:json#test
+
 """
 def _get_client_ip(request):
     # Respect reverse proxy headers if present

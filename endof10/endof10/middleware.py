@@ -5,6 +5,8 @@ class LocationMiddleware:
         self.get_response = get_response
 
     def __call__(self, request):
+        data = lookup_location(client_ip(request))
+        print('\nmiddleware: '+str(data))
         if "country" not in request.session:
             data = lookup_location(client_ip(request))
             request.session["country"] = data.get("country") or "Unknown"

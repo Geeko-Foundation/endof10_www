@@ -7,23 +7,24 @@ register = template.Library()
 
 
 @register.inclusion_tag("includes/place.html", takes_context=True)
-def get_locations(context):
+def get_locations_all(context):
     all_locations = Locations.objects.all()
-    print(all_locations[0].name)
+    print('tag: get locations '+all_locations[0].name)
     return {
         "all_locations": all_locations,
     }
 
 @register.inclusion_tag("includes/place.html", takes_context=True)
-def get_locations_all(context):
+def get_locations_local(context):
     request = context.get("request")
-    qs = Locations.objects.all().order_by("name")
-
+    local_locs = Locations.objects.all().order_by("name")
+    print('tag: get locations '+local_locs[0].name)
+    #print('from template tag')
     if request:
         code = request.session.get("country_code")
         if code:                              # e.g. "DE"
-            qs = qs.filter(addressCountry__iexact=code)
-    return {"all_locations": qs}
+            loc = local_locs.filter(addressCountry__iexact=code)
+    return {"all_locations": loc}
 
 @register.simple_tag
 def get_countries():

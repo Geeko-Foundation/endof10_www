@@ -8,7 +8,7 @@ from wagtail.documents import urls as wagtaildocs_urls
 
 from search import views as search_views
 
-from base.views import location_view
+#from base.views import location_view
 from supporter.views import import_data
 
 urlpatterns = [
@@ -17,7 +17,7 @@ urlpatterns = [
     path("documents/", include(wagtaildocs_urls)),
     path('pages/', include(wagtail_urls)),
     path("search/", search_views.search, name="search"),
-    path("location/", location_view, name="location"), # get client location for map
+    #path("location/", location_view, name="location"), # get client location for map
     path("loader/", import_data),
 ]
 
